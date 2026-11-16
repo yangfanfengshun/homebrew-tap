@@ -1,6 +1,6 @@
 cask "specweaver" do
-  version "0.3.4"
-  sha256 "561be57ed63d7059de34fad436977fc336d0b05b003d3ca0d161041399e0eac9"
+  version "0.3.5"
+  sha256 "1180b8eabe5b27647577f6896c442348c00dfa4f22b1d6c92f69f2a80ddc0990"
 
   url "https://github.com/yangfanfengshun/SpecWeaver-App/releases/download/v#{version}/SpecWeaver_#{version}_universal.dmg"
   name "SpecWeaver"
